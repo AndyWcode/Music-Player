@@ -2,26 +2,25 @@ html,
 body,
 *{
   margin:0;
-  padding: 0%;
+  padding: 0;
   box-sizing: border-box;
   font-size: 20px;
 }
 
-:root{
+:root {
   --light-blue: #2998ff;
   --light-orange: #ff7730;
-  --primary: var(--light-orange)
+  --primary: var(--light-orange);
 }
 
-
-
-.light{
-  --primary: var(var(--light-blue))
+.light {
+  --primary: var(--light-blue);
 }
 
-.dark{
-  --primary: var(var(--light-orange))
+.dark {
+  --primary: var(--light-orange);
 }
-body{
+
+body {
   background-color: var(--primary);
 }
