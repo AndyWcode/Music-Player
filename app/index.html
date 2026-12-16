@@ -6,9 +6,22 @@
     <link rel="stylesheet" href="/src/style.css">
     <title>app</title>
   </head>
-  <body class ="dark">
-    <h1>testtest</h1>
-    <button>CLICK ME</button>
+  <body>
+    <div class = "Musicpart">
+    <button class = "play">Play Song</button>
+    <audio src = "/07-Lon Lon Ranch.mp3"></audio>
+    </div>
+    
+    <form action="submit">
+      <label for="name">Add Song Name</label>
+      <input type="file" name="name" id="name" />
+      <button type="submit">Click Me</button>
+    </form>
+
+    <div class = "playlist">
+      
+
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

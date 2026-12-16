@@ -10,5 +10,31 @@
 //     document.querySelector("body").classList.add("dark")
 //   }
 // }
+let playlist ={}
+function addsong(aud){
+    if(!(playlist[aud])){
 
-// document.querySelector("button").addEventListener("click", changebackground)
+}
+
+
+}
+
+
+
+
+
+
+
+ document.querySelector("button").addEventListener("click", function (){
+    console.log("hi")
+    let song = document.querySelector("audio");
+    if(song.paused){song.play();}
+    else{song.pause()}
+ })
+
+ document.querySelector("form").addEventListener("submit", function (event) {
+  event.preventDefault();
+  let x = document.querySelector("#name");
+  console.log(x.value);
+  x.value = "";
+});
