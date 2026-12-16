@@ -35,6 +35,8 @@ function addsong(aud){
  document.querySelector("form").addEventListener("submit", function (event) {
   event.preventDefault();
   let x = document.querySelector("#name");
+  let y = document.querySelector("#img");
   console.log(x.value);
+  console.log(y.value);
   x.value = "";
 });
