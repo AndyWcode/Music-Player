@@ -11,17 +11,28 @@
 //   }
 // }
 let playlist ={}
-function addsong(aud){
-    if(!(playlist[aud])){
+
+
+
+function addplaylist(namesong, file){
+    const songplaylist = document.querySelector("playlistshow");
+    if(!(playlist[namesong]))
+    {
+    let songadded = {
+        Sname:namesong,
+        Sfile:file
+    }
+    playlist[namesong] = {...songadded}
+
+    songplaylist.insertAdjacentElement("beforeend",
+        
+    )
+    }
+    console.log(playlist)
+
 
 }
-
-
-}
-
-
-
-
+    
 
 
 
@@ -35,8 +46,9 @@ function addsong(aud){
  document.querySelector("form").addEventListener("submit", function (event) {
   event.preventDefault();
   let x = document.querySelector("#name");
-  let y = document.querySelector("#img");
-  console.log(x.value);
-  console.log(y.value);
+  let y = document.querySelector("#file");
+  let audiolink = URL.createObjectURL(y.files[0]);
+  addplaylist(x.value, audiolink);
   x.value = "";
+  y.value = "";
 });

@@ -24,3 +24,11 @@ body,
 body {
   background-color: var(--primary);
 } */
+
+.playlistshow{
+
+
+  width: 20rem;
+  height: 20rem;
+  background-color:azure;
+}
